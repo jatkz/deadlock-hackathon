@@ -1,0 +1,14 @@
+<root>
+  <styles>
+    <include src="s2r://panorama/styles/base.vcss_c" />
+  </styles>
+  <scripts>
+    <include src="s2r://panorama/scripts/night_shift_soul_delta.vjs_c" />
+  </scripts>
+
+  <Panel class="WindowRoot" id="WindowRoot" hittest="false"
+         disallowedstyleflags="hover,descendantfocus"
+         style="width: 100%; height: 100%;">
+    <CitadelHud id="Hud" />
+  </Panel>
+</root>
